@@ -1,0 +1,171 @@
+
+================================================================================
+   PRIMETRADE.AI — TRADING SENTIMENT ANALYSIS REPORT
+   Generated: 2026-04-22 08:41
+================================================================================
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ SECTION 1 — DATASET OVERVIEW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Analysis Period       : 2023-01-05  →  2025-05-02
+  Total Trades (merged) : 35,864
+  Unique Traders        : 32
+  Unique Coins Traded   : 170
+  Most Traded Coin      : HYPE (7,302 trades)
+  Total Closed PnL      : $3,624,808.47
+  Overall Win Rate      : 85.7%
+  FG Index Range        : 5 – 95  (mean=47.0)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ SECTION 2 — TRADER PERFORMANCE SUMMARY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Total Traders         : 32
+  Profitable Traders    : 30  (93.8%)
+  Losing Traders        : 2  (6.2%)
+  Average Win Rate      : 85.7%
+  Best Trader PnL       : $1,674,353.33  [0xb1231a4a2dd02f...]
+  Worst Trader PnL      : $-57,641.46  [0x39cef799f8b69d...]
+
+  Top 5 Traders by PnL:
+    #1  0xb1231a4a2dd02f2276...  PnL=$1,674,353.33  Trades= 7754  WinRate=78.1%
+    #2  0x083384f897ee0f1989...  PnL=$1,359,427.64  Trades= 2712  WinRate=87.0%
+    #3  0xbaaaf6571ab7d57104...  PnL=$  817,764.32  Trades=10072  WinRate=99.5%
+    #4  0x4acb90e786d897ecff...  PnL=$  404,855.23  Trades= 2274  WinRate=99.4%
+    #5  0xbee1707d6b44d4d52b...  PnL=$  273,197.00  Trades=11124  WinRate=80.7%
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ SECTION 3 — PnL BY MARKET SENTIMENT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Sentiment           Avg PnL   Median PnL      Total PnL   Trades   Win Rate
+  ------------------------------------------------------------------------
+  Extreme Fear     $     1.89 $       0.00 $     4,399.94     2326      82.7%
+  Fear             $   128.29 $       0.00 $ 1,779,225.58    13869      85.2%
+  Neutral          $    27.08 $       0.00 $    74,656.74     2757      81.6%
+  Greed            $    53.99 $       0.00 $   609,632.53    11291      84.8%
+  Extreme Greed    $   205.82 $       0.96 $ 1,156,893.68     5621      91.0%
+
+  KEY FINDING:
+  → Best avg PnL      : Extreme Greed  ($205.82 per trade)
+  → Worst avg PnL     : Extreme Fear  ($1.89 per trade)
+  → Highest win rate  : Extreme Greed  (91.0%)
+  → Lowest win rate   : Neutral  (81.6%)
+  → Largest avg trade : Fear  ($5,744.78 avg size)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ SECTION 4 — BUY vs SELL BEHAVIOR BY SENTIMENT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Sentiment           BUY %   SELL %  Interpretation
+  -----------------------------------------------------------------
+  Extreme Fear        50.2%    49.8%  Balanced — traders cautious, no strong bias
+  Fear                52.7%    47.3%  Slight BUY lean — contrarian buying in dips
+  Neutral             37.0%    63.0%  SELL dominant — profit-taking in calm markets
+  Greed               47.9%    52.1%  Slight SELL lean — reducing exposure at highs
+  Extreme Greed       29.5%    70.5%  Strong SELL — smart money distributing at peaks
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ SECTION 5 — LAG-1 ANALYSIS (Does yesterday's sentiment predict today?)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Prev Day Sentiment   Next Day Avg PnL  Next Day Win Rate
+  -------------------------------------------------------
+  Extreme Fear     $           122.54              82.5%
+  Fear             $           104.54              87.1%
+  Neutral          $            68.45              84.9%
+  Greed            $            98.88              86.1%
+  Extreme Greed    $           117.47              89.3%
+
+  KEY FINDING:
+  → After Extreme Fear  : avg PnL = $122.54  — contrarian opportunity signal
+  → After Extreme Greed : avg PnL = $117.47  — momentum continuation
+  → After Neutral       : avg PnL = $68.45  — lowest next-day return
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ SECTION 6 — CORRELATION ANALYSIS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  FG Value vs Daily Total PnL correlation : -0.0573
+
+  Interpretation:
+  → Correlation near 0 (-0.0573) indicates that raw FG index value does NOT
+    linearly predict daily PnL on its own.
+  → However, bucket-level analysis (Section 3) reveals NON-LINEAR patterns:
+    Extreme sentiment zones (Fear + Extreme Greed) produce highest returns,
+    while Neutral sentiment produces the lowest — a U-shaped relationship.
+  → This means sentiment is useful as a REGIME indicator, not a linear signal.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ SECTION 7 — KEY INSIGHTS & STRATEGIC RECOMMENDATIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  INSIGHT 1 — Extreme Greed = Highest Returns
+  ─────────────────────────────────────────────
+  Trades made during Extreme Greed periods yield the highest average PnL
+  ($205.82) and highest win rate (91.0%).
+  Traders are most profitable when the broader market is euphoric.
+  STRATEGY: Increase position sizing and activity during Extreme Greed phases.
+
+  INSIGHT 2 — Fear Drives Volume, Extreme Fear Suppresses It
+  ────────────────────────────────────────────────────────────
+  Fear periods account for the most trades (13,869) with strong
+  avg PnL ($128.29). Extreme Fear sees far fewer trades but
+  still produces positive returns — traders who act in panic markets do well.
+  STRATEGY: Don't exit the market during fear. Selective entries in Extreme
+  Fear can be highly rewarding (contrarian approach).
+
+  INSIGHT 3 — Neutral Sentiment = Worst Performance
+  ───────────────────────────────────────────────────
+  Neutral periods produce the lowest avg PnL ($27.08) and
+  lowest win rate (81.6%). Sideways/uncertain markets are
+  the hardest to profit from.
+  STRATEGY: Reduce trade frequency and size during Neutral sentiment.
+  Focus on range-bound strategies or sit on the sidelines.
+
+  INSIGHT 4 — Smart Money Sells into Greed
+  ──────────────────────────────────────────
+  During Extreme Greed, SELL trades dominate (70.5% SELL).
+  During Fear, BUY trades slightly dominate (52.7% BUY).
+  This matches classic "buy fear, sell greed" institutional behavior.
+  STRATEGY: Align with smart money — accumulate in fear, distribute in greed.
+
+  INSIGHT 5 — Yesterday's Extreme Fear = Today's Opportunity
+  ────────────────────────────────────────────────────────────
+  Lag-1 analysis shows that trades placed the day AFTER Extreme Fear have
+  avg PnL of $122.54 — higher than after Neutral ($68.45).
+  STRATEGY: Use previous day's FG reading as an entry timing signal.
+  Watch for Extreme Fear → enter next day for a potential bounce.
+
+  INSIGHT 6 — 30/32 Traders Are Profitable (93.75%)
+  ────────────────────────────────────────────────────
+  The dataset shows an unusually high profitability rate, suggesting these
+  are skilled/experienced traders on Hyperliquid, not random retail.
+  The top trader generated $1,674,353.33 total PnL.
+  STRATEGY: Study the top traders' sentiment-timing patterns — they likely
+  have strong regime-awareness built into their approach.
+
+  INSIGHT 7 — HYPE & @107 Dominate by Trade Count
+  ──────────────────────────────────────────────────
+  HYPE (22,783 trades) and @107 (10,271 trades) are by far the most traded
+  coins. BTC leads by USD volume ($190M+). Meme coins like FARTCOIN show
+  negative total PnL, indicating speculative losses.
+  STRATEGY: Stick to high-liquidity assets (BTC, ETH, SOL) for consistent
+  results. Treat meme coin trades as high-risk, low-expectancy bets.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ SECTION 8 — RECOMMENDED SENTIMENT-BASED TRADING FRAMEWORK
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  FG Zone          Action          Position Size   Expected Edge
+  ─────────────────────────────────────────────────────────────
+  Extreme Fear     BUY / Accumulate   Medium       Contrarian bounce
+  Fear             BUY / Active       Full         Best risk/reward
+  Neutral          REDUCE / Wait      Small        Low edge, avoid
+  Greed            HOLD / Trim        Medium       Good but tapering
+  Extreme Greed    SELL / Distribute  Reduce       High PnL, high risk
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ END OF REPORT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

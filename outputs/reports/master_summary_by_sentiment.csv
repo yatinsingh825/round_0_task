@@ -1,0 +1,6 @@
+sentiment_bucket,trade_count,avg_pnl_usd,total_pnl_usd,win_rate_pct,avg_trade_size_usd,buy_pct,sell_pct,lag1_avg_pnl,lag1_win_rate_pct
+Extreme Fear,2326,1.89,4399.94,82.7,4118.76,50.2,49.8,122.54,82.5
+Fear,13869,128.29,1779225.58,85.2,5744.78,52.7,47.3,104.54,87.1
+Neutral,2757,27.08,74656.74,81.6,4330.63,37.0,63.0,68.45,84.9
+Greed,11291,53.99,609632.53,84.8,5052.33,47.9,52.1,98.88,86.1
+Extreme Greed,5621,205.82,1156893.68,91.0,3242.09,29.5,70.5,117.47,89.3
